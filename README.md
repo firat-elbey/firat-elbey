@@ -1,4 +1,4 @@
-I began my career as a research scientist in biochemistry and genomics before spending more than a decade leading AI products from early research through commercial launch. Today at Google Data & AI, I focus on the context layer for agents, helping systems learn from experience without retraining weights. Previously at Amazon, I led product across the Titan, Nova 1, and Nova 2 foundation models and Alexa's Let's Chat.
+I began my career as a research scientist in biochemistry and genomics before spending more than a decade leading AI products from early research through commercial launch. Today at Google Data & AI, I focus on the context layer for agents, helping systems learn from experience without retraining weights. Previously at Amazon, I led product for the Nova 1 and Nova 2 foundation models and Alexa's Let's Chat.
 
 The repositories here are open-source tools and small experiments across agent context, evaluation, and hardware, exploring where model weights stop and what the surrounding context, verification, and system layers need to do in practice. Independent repositories are my own MIT-licensed work outside employer product deliverables.
 
