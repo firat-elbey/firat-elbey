@@ -7,7 +7,6 @@ The repositories here are open-source tools and small experiments across agent c
 - [Muninn](https://github.com/firat-elbey/Muninn): Local Python, SQLite, and OKF persistent memory and code-localization engine for coding agents (44.7% top-1 and 80.0% top-10 on 300 SWE-bench Lite issues, 0.611 F1 on DependEval).
 - [Open Knowledge Format (OKF)](https://github.com/open-knowledge-format/open-knowledge-format) *(contributor)*: Open standard (600+ stars) for sharing structured context, provenance, and verification history across agents beyond ad-hoc LLM-wiki files.
 - [firatelbey.ai](https://firatelbey.ai/) ([Model card](https://firatelbey.ai/model-card/) · [OVERTHINK](https://firatelbey.ai/games/) · [llms.txt](https://firatelbey.ai/llms.txt)): Personal site, human model card, and an interactive reasoning-budget game paired with [The Overthinking Problem in AI](https://www.amazon.science/blog/the-overthinking-problem-in-ai).
-- [ESP-OTA](https://github.com/firat-elbey/ESP-OTA): Over-the-air firmware update tooling for ESP32 microcontrollers.
 
 ### Selected writing and talks
 
